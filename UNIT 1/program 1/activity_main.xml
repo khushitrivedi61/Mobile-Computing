@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Android Studio Installation"
+            android:textColor="#6E30DC"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Download Android Studio from developer.android.com/studio.&#10;&#10;2. Run the installer and complete the setup.&#10;&#10;3. Select Standard Setup in the Setup Wizard.&#10;&#10;4. Accept the licenses and install the Android SDK.&#10;&#10;5. Check SDK Platforms and SDK Tools in SDK Manager.&#10;&#10;6. Create an emulator using Device Manager.&#10;&#10;7. Create a new project and select Java."
+            android:textSize="18sp"
+            android:textColor="#333333" />
+    </LinearLayout>
+</ScrollView>
